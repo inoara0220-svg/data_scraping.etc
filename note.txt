@@ -1,0 +1,7 @@
+new things i learned when coding
+1. value_if_true if condition else value_if_false
+ex) result = "Pass" if score >= 60 else "Fail"
+- i read this like, "take value_if_true if the condition is True, otherwise take value_if_false"
+- a one-line if (a if condition else b) is not a statement —
+it’s an expression. That means it produces a value you can use anywhere a normal value would go.
+
