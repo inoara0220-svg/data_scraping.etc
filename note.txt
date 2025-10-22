@@ -1,7 +1,30 @@
-new things i learned when coding
-1. value_if_true if condition else value_if_false
-ex) result = "Pass" if score >= 60 else "Fail"
-- i read this like, "take value_if_true if the condition is True, otherwise take value_if_false"
-- a one-line if (a if condition else b) is not a statement —
-it’s an expression. That means it produces a value you can use anywhere a normal value would go.
+a rough structure for main2.py
+1. have a user input a name of a univ
+
+2. put the name into a blank cell in the first column
+
+3.i need to get a difficulty score of a univ.
+    decide one website and look it up on the website
+        use passnavi for it
+    extract the whole range of the difficulty score of the univ
+    i need to catch the first number in a string
+    i can use this kind of code for that
+        import re
+        text =
+        """
+        【過去問あり】同志社大学の偏差値は55.0〜62.5です。理工学部の偏差値は57.5〜62.5、経済学部の偏差値は60.0、文学部の偏差値は57.5
+        〜62.5、商学部の偏差値は60.0〜62.5、社会学部の偏差値は55.0〜62.5、法学部の偏差値は60.0〜62.5などとなっています
+        """
+        # Search for the first number
+        match = re.search(r'\d+', text)
+        if match:
+        first_number = int(match-group())
+        print(first_number) # Output:
+
+
+4.
+
+
+
+
 
